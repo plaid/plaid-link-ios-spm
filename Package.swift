@@ -5,8 +5,8 @@ import PackageDescription
 /// This XCFramework can be used by Xcode 16.1.0 and later.
 let linkKitXCFramework = Target.binaryTarget(
   name: "LinkKit",
-  url: "https://github.com/plaid/plaid-link-ios/releases/download/6.5.9/LinkKit.xcframework.zip",
-  checksum: "5472eb2989e5d4df11d9a8f6a028f96b6b2a22b4d7d53a31d346ac73859d8098"
+  url: "https://github.com/plaid/plaid-link-ios/releases/download/6.5.10/LinkKit.xcframework.zip",
+  checksum: "3b78176801f34ba652f44ef89975d3bd09ed291d971ee6434a06e75c5864738b"
 )
 
 let package = Package(
